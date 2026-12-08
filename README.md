@@ -156,4 +156,4 @@ Number of service centre: 2
 
 ## RESULT
 
-Thus, the average number of materials in the system and conveyor, and the waiting time of each material in the system and conveyor are found successfully.
+Thus, the average number of materials in the system and conveyor, and the waiting time of each material in the system and conveyor are found successfully..
